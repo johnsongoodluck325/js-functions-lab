@@ -13,7 +13,7 @@ function addNumbers(num1, num2) {
 console.log("Sum:", addNumbers(5, 7)); 
 
 
-let x = 13; 
+let x = 10; 
 
 function changeValue() {
   let x = 99; 
